@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shronal Duwal</title>
+  <meta name="description" content="Shronal Duwal — Computer Engineering student, frontend developer and full-stack enthusiast from Nepal.">
+  <link rel="icon" type="image/x-icon" sizes="180x180" href="images/wbi.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&family=Barlow:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Yatra+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav-wordmark" aria-label="Shronal Duwal — home">Shronal<span>.</span></a>
+    <nav class="nav-links" id="main-nav" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#exposure">Exposure</a>
+      <a href="#experience">Experience</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navOverlay">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay">
+    <a href="#projects">Projects</a>
+    <a href="#exposure">Exposure</a>
+    <a href="#experience">Experience</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#skills">Skills</a>
+    <a href="#about">About</a>
+    <a href="#contact" class="overlay-cta">Hire Me</a>
+  </div>
+
+  <main>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero" id="home">
+      <div class="hero-left">
+        <p class="hero-origin">▲ Kathmandu, Nepal · Computer Engineering</p>
+        <h1 class="hero-name">
+          <span class="name-clip"><span class="name-word name-word--1">Shronal</span></span>
+          <span class="name-clip"><span class="name-word name-word--2">Duwal<span>.</span></span></span>
+        </h1>
+        <p class="hero-tagline">Frontend developer and full-stack enthusiast. I build useful software with Django, C++ and the
+          modern web.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+          <div class="hero-socials">
+            <a href="https://www.facebook.com/shronalduwal" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/shronal-d-38b0a8301/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/shronalduwal/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/shronal" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right tri-field" aria-hidden="true">
+        <div class="hero-art">
+          <div class="hero-art-mark">▲</div>
+          <div class="hero-art-mono">श्रोनाल</div>
+          <div class="hero-art-cap">Developer · Builder · Learner</div>
+        </div>
+        <div class="hero-badge">Open to Work</div>
+      </div>
+    </section>
+    <div class="hero-line"></div>
+
+    <!-- ═══════════ TICKER ═══════════ -->
+    <div class="ticker" aria-label="Latest highlights">
+      <div class="ticker-label">Latest</div>
+      <div class="ticker-wrap">
+        <div class="ticker-track">
+          <div class="ticker-item ticker-item--now"><span class="ticker-date">Now</span> SEBON · Full Stack Developer Intern</div>
+          <div class="ticker-item"><span class="ticker-date">Jul 2026</span> Embark Innovation Hackathon · Top 125 Teams</div>
+          <div class="ticker-item"><span class="ticker-date">Apr–Jun 2026</span> National Economic Census · Enumerator</div>
+          <div class="ticker-item"><span class="ticker-date">2026</span> UNESCO Youth Hackathon</div>
+          <div class="ticker-item"><span class="ticker-date">2026</span> Kathfest 3.0 · 36-Hour Hackathon</div>
+          <div class="ticker-item"><span class="ticker-date">2026</span> National Exhibition · CLOCKIT!!</div>
+          <div class="ticker-item"><span class="ticker-date">2026</span> Khwopa CEEL Conference</div>
+          <div class="ticker-item"><span class="ticker-date">90 Hrs</span> Nobel Fundamentals Internship</div>
+          <!-- duplicate for seamless loop -->
+          <div class="ticker-item ticker-item--now" aria-hidden="true"><span class="ticker-date">Now</span> SEBON · Full Stack Developer Intern</div>
+          <div class="ticker-item" aria-hidden="true"><span class="ticker-date">Jul 2026</span> Embark Innovation Hackathon · Top 125 Teams</div>
+          <div class="ticker-item" aria-hidden="true"><span class="ticker-date">Apr–Jun 2026</span> National Economic Census · Enumerator</div>
+          <div class="ticker-item" aria-hidden="true"><span class="ticker-date">2026</span> UNESCO Youth Hackathon</div>
+          <div class="ticker-item" aria-hidden="true"><span class="ticker-date">2026</span> Kathfest 3.0 · 36-Hour Hackathon</div>
+          <div class="ticker-item" aria-hidden="true"><span class="ticker-date">2026</span> National Exhibition · CLOCKIT!!</div>
+          <div class="ticker-item" aria-hidden="true"><span class="ticker-date">2026</span> Khwopa CEEL Conference</div>
+          <div class="ticker-item" aria-hidden="true"><span class="ticker-date">90 Hrs</span> Nobel Fundamentals Internship</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════ PROJECTS ═══════════ -->
+    <section class="section" id="projects">
+      <div class="section-head r">
+        <h2 class="section-title">Featured Projects</h2>
+        <a href="https://github.com/shronal" target="_blank" rel="noopener" class="section-more">All on GitHub →</a>
+      </div>
+
+      <div class="feature-layout">
+        <div class="art-box tri-field r" role="button" tabindex="0" aria-label="Open KhEC Chatbot gallery"
+          onclick="openProject('gallery','KhEC Chatbot','A web-based academic assistance platform developed using Django that combines a college chatbot with an automated question-paper generator for Khwopa Engineering College.',['Django','OpenAI','PostgreSQL'],'',['images/khec_chatbot/chatbot (1).png','images/khec_chatbot/chatbot (2).png','images/khec_chatbot/chatbot (3).png','images/khec_chatbot/chatbot (4).png','images/khec_chatbot/chatbot (5).png','images/khec_chatbot/chatbot (6).png','images/khec_chatbot/chatbot (7).png','images/khec_chatbot/chatbot (8).png','images/khec_chatbot/chatbot (9).png','images/khec_chatbot/chatbot (10).png','images/khec_chatbot/chatbot (11).png'])">
+          <img src="images/khec_chatbot/chatbot (1).png" alt="" loading="lazy">
+          <div class="art-body">
+            <div class="art-mark">▲</div>
+            <div class="art-eyelet">Featured Build · 2026</div>
+            <div class="art-title">KhEC<br>Chatbot</div>
+            <div class="art-sub">Django · OpenAI</div>
+          </div>
+        </div>
+
+        <div class="feature-copy r d1">
+          <p class="eyelet">Latest Project · Django + OpenAI</p>
+          <h3 class="feature-title">KhEC Chatbot</h3>
+          <p class="feature-meta">College chatbot + automated question-paper generator</p>
+          <p class="body-p">A web-based academic assistance platform built with Django. It combines a college chatbot
+            with an automated question-paper generator for <strong>Khwopa Engineering College</strong>.</p>
+          <div class="tag-row">
+            <span class="tag">Django</span><span class="tag">OpenAI</span><span class="tag">PostgreSQL</span>
+          </div>
+          <div class="action-row">
+            <button class="pill solid"
+              onclick="document.querySelector('#projects .art-box').click()"><i class="fas fa-images"></i> View Gallery</button>
+            <a href="https://github.com/shronal" target="_blank" rel="noopener" class="pill"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="sub-heading r">
+        <span class="sub-heading-label">All Projects</span><span class="sub-heading-line"></span>
+      </div>
+
+      <div class="list-table">
+        <div class="list-row r" role="button" tabindex="0"
+          onclick="openProject('video','The Retrieval Hub','A comprehensive lost and found web application allowing users to post, search, and claim lost or found items.',['Django','PostgreSQL','HTML/CSS'],'https://github.com/shronal/retrieval_hub/','videos/laf.mp4')">
+          <span class="list-play">▶</span>
+          <span class="list-name">The Retrieval Hub<span class="list-desc">Lost-and-found web app: post, search and claim items.</span></span>
+          <span class="list-meta">Django · PostgreSQL</span>
+          <span class="list-badge">Demo Video</span>
+        </div>
+        <div class="list-row r" role="button" tabindex="0"
+          onclick="openProject('gallery','KhEC Event Flow','A comprehensive event management system for college-level events with admin, organizer, and user roles.',['Django','PostgreSQL','Bootstrap'],'https://github.com/shronal/khec_ems',['images/ems/ems (2).png','images/ems/ems (3).png','images/ems/ems (4).png','images/ems/ems (5).png','images/ems/ems1.png','images/ems/ems (7).png','images/ems/ems (8).png','images/ems/ems (9).png','images/ems/ems (10).png'])">
+          <span class="list-play">▶</span>
+          <span class="list-name">KhEC Event Flow<span class="list-desc">College event management with admin, organizer and user roles.</span></span>
+          <span class="list-meta">Django · Bootstrap</span>
+          <span class="list-badge">Gallery</span>
+        </div>
+        <div class="list-row r" role="button" tabindex="0"
+          onclick="openProject('gallery','Hotel Vehicle Reservation','A C++ graphics-based reservation system for managing vehicle bookings in hotels with interactive GUI.',['C++','Graphics.h','DSA'],'https://github.com/shronal/reservationsystem/',['images/c++/a (1).jpg','images/c++/a (2).jpg','images/c++/a (3).jpg','images/c++/a (4).jpg','images/c++/a (5).jpg','images/c++/a (6).jpg','images/c++/a (7).jpg','images/c++/a (8).jpg','images/c++/a (9).jpg','images/c++/a (10).jpg','images/c++/a (11).jpg','images/c++/a (12).jpg','images/c++/a (13).jpg','images/c++/a (14).jpg','images/c++/a (15).jpg','images/c++/a (16).jpg','images/c++/a (17).jpg','images/c++/a (18).jpg','images/c++/a (19).jpg','images/c++/a (20).jpg','images/c++/a (21).jpg','images/c++/a (22).jpg','images/c++/a (23).jpg','images/c++/a (24).jpg','images/c++/a (25).jpg','images/c++/a (26).jpg','images/c++/a (27).jpg','images/c++/a (28).jpg','images/c++/a (29).jpg','images/c++/a (30).jpg','images/c++/a (31).jpg','images/c++/a (32).jpg','images/c++/a (33).jpg','images/c++/a (34).jpg','images/c++/a (35).jpg','images/c++/a (36).jpg','images/c++/a (37).jpg','images/c++/a (38).jpg'])">
+          <span class="list-play">▶</span>
+          <span class="list-name">Hotel Vehicle Reservation<span class="list-desc">C++ graphics-based booking system with an interactive GUI.</span></span>
+          <span class="list-meta">C++ · Graphics.h</span>
+          <span class="list-badge">Gallery</span>
+        </div>
+        <div class="list-row r" role="button" tabindex="0"
+          onclick="openProject('video','Tree Traversal Visualizer','An interactive DSA visualizer demonstrating binary tree traversals with graphics.h.',['C++','Graphics','DSA'],'https://github.com/shronal/tree_traversal','videos/tree.mp4')">
+          <span class="list-play">▶</span>
+          <span class="list-name">Tree Traversal Visualizer<span class="list-desc">Interactive DSA visualizer for binary tree traversals.</span></span>
+          <span class="list-meta">C++ · DSA</span>
+          <span class="list-badge">Demo Video</span>
+        </div>
+        <div class="list-row r">
+          <span class="list-play"></span>
+          <span class="list-name">The Portfolio Website<span class="list-desc">This site: a responsive portfolio of my projects and skills.</span></span>
+          <span class="list-meta">JavaScript · HTML/CSS</span>
+          <span class="list-badge">You're Here</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ EXPOSURE ═══════════ -->
+    <section class="section section-alt" id="exposure">
+      <div class="section-head r">
+        <h2 class="section-title">Exposure &amp; Events</h2>
+        <a href="#certificates" class="section-more">Certificates →</a>
+      </div>
+
+      <div class="show-list">
+        <div class="show-row r">
+          <div class="show-date"><div class="show-day">27</div><div class="show-month">Jul 2026</div></div>
+          <div class="show-info">
+            <div class="show-venue">Embark Innovation Hackathon 2026</div>
+            <p class="show-location">Embark College. Selected among <strong>125 teams</strong> for three days of turning ideas into
+              solutions for real-world community challenges.</p>
+            <div class="tag-row"><span class="tag">Hackathon</span><span class="tag">Innovation</span><span class="tag">Teamwork</span></div>
+          </div>
+          <button class="btn-sm outline" onclick="document.getElementById('cert-embark').click()">Certificate</button>
+        </div>
+
+        <div class="show-row r">
+          <div class="show-date"><div class="show-day">36h</div><div class="show-month">2026</div></div>
+          <div class="show-info">
+            <div class="show-venue">Kathfest 3.0 — Hackathon 3.0</div>
+            <p class="show-location">Kathford College. A <strong>36-hour coding marathon</strong> where innovators came together to
+              build, collaborate and solve real-world challenges.</p>
+            <div class="tag-row"><span class="tag">Hackathon</span><span class="tag">36-Hour Sprint</span><span class="tag">Innovation</span></div>
+          </div>
+          <button class="btn-sm outline" onclick="document.getElementById('cert-kathfest').click()">Certificate</button>
+        </div>
+
+        <div class="show-row r">
+          <div class="show-date"><div class="show-day">'26</div><div class="show-month">Global</div></div>
+          <div class="show-info">
+            <div class="show-venue">UNESCO Youth Hackathon 2026</div>
+            <p class="show-location">Theme: <strong>“Play Your Part: Youth Designing the Future of Media and Information
+                Literacy”</strong>. A global initiative tackling misinformation, digital literacy and online safety.</p>
+            <div class="tag-row"><span class="tag">UNESCO</span><span class="tag">MIL</span><span class="tag">Youth Innovation</span></div>
+          </div>
+          <button class="btn-sm outline" onclick="document.getElementById('cert-unesco').click()">Certificate</button>
+        </div>
+
+        <div class="show-row r">
+          <div class="show-date"><div class="show-day">'26</div><div class="show-month">National</div></div>
+          <div class="show-info">
+            <div class="show-venue">National Exhibition — CLOCKIT!!</div>
+            <p class="show-location">Exhibited and live-demonstrated <strong>CLOCKIT!!</strong>, an interactive face puzzle game
+              powered by webcam and MediaPipe hand tracking, played solo or multiplayer with pinch gestures.</p>
+            <div class="tag-row"><span class="tag">Live Demo</span><span class="tag">MediaPipe</span><span class="tag">Computer Vision</span></div>
+          </div>
+          <a href="puzzle.html" target="_blank" class="btn-sm">Try CLOCKIT!!</a>
+        </div>
+
+        <div class="show-row r">
+          <div class="show-date"><div class="show-day">'26</div><div class="show-month">Conference</div></div>
+          <div class="show-info">
+            <div class="show-venue">Khwopa CEEL 2026</div>
+            <p class="show-location">National Conference on Computer, Electrical, Electronics and Communication Engineering:
+              research sessions and networking with engineers from across Nepal.</p>
+            <div class="tag-row"><span class="tag">Networking</span><span class="tag">Research</span><span class="tag">Engineering</span></div>
+          </div>
+          <a href="https://ceel.khwopaconference.com/" target="_blank" rel="noopener" class="btn-sm">Conference Site</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ EXPERIENCE ═══════════ -->
+    <section class="section" id="experience">
+      <div class="section-head r">
+        <h2 class="section-title">Experience</h2>
+        <a href="doc/resume_shronal.pdf" target="_blank" class="section-more">Résumé →</a>
+      </div>
+
+      <div class="cols">
+        <article class="col r">
+          <span class="col-index">01 · Professional</span>
+          <h3 class="col-name">Full Stack Developer</h3>
+          <span class="col-role">SEBON · Government of Nepal</span>
+          <p class="col-bio">Worked at <strong>SEBON</strong>, the regulator for Nepal's securities market, building web-based
+            systems and digital solutions that improve workflows, operational efficiency and secure access to
+            information in a government institution.</p>
+          <div class="fact-list">
+            <div class="fact-row"><span class="fact-label">Sector</span><span class="fact-val">Government</span></div>
+            <div class="fact-row"><span class="fact-label">Location</span><span class="fact-val">Nepal</span></div>
+          </div>
+          <span class="status">Professional Experience</span>
+        </article>
+
+        <article class="col r d1">
+          <span class="col-index">02 · Internship</span>
+          <h3 class="col-name">Intern — Full Stack Developer</h3>
+          <span class="col-role">Securities Board of Nepal (SEBON)</span>
+          <p class="col-bio">Hands-on exposure to the capital market, securities regulation, investor protection and
+            financial market operations, and to the role of SEBON in keeping the market transparent, accountable
+            and fair.</p>
+          <div class="tag-row">
+            <span class="tag">Capital Market</span><span class="tag">Regulation</span><span class="tag">Research</span>
+          </div>
+          <span class="status live">Currently Ongoing</span>
+        </article>
+
+        <article class="col r d2">
+          <span class="col-index">03 · Government Service</span>
+          <h3 class="col-name">Census Enumerator</h3>
+          <span class="col-role">Central Bureau of Statistics</span>
+          <p class="col-bio">Appointed for the <strong>National Economic Census 2026</strong>, a nationwide effort documenting
+            Nepal's economic structure, workforce and business landscape. The work called for accuracy, field
+            discipline and civic responsibility.</p>
+          <div class="fact-list">
+            <div class="fact-row"><span class="fact-label">Start</span><span class="fact-val">15 April 2026</span></div>
+            <div class="fact-row"><span class="fact-label">End</span><span class="fact-val">21 June 2026</span></div>
+            <div class="fact-row"><span class="fact-label">Duration</span><span class="fact-val">~2.5 months</span></div>
+          </div>
+          <span class="status">Service Completed</span>
+        </article>
+
+        <article class="col r d3">
+          <span class="col-index">04 · International</span>
+          <h3 class="col-name">Leadership &amp; Technical Intern</h3>
+          <span class="col-role">Global Nobel Internship</span>
+          <p class="col-bio">Completed the <strong>90-hour Nobel Fundamentals Program</strong>, an international
+            learner-to-leader initiative built on mentorship, collaborative learning and public speaking.</p>
+          <div class="tag-row">
+            <span class="tag">Leadership</span><span class="tag">Web Design</span><span class="tag">Presentation</span>
+          </div>
+          <span class="status">90 Hours Completed</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════ CERTIFICATES ═══════════ -->
+    <section class="section section-alt" id="certificates">
+      <div class="section-head r">
+        <h2 class="section-title">Certificates</h2>
+        <span class="section-more">Click to view</span>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card r" role="button" tabindex="0"
+          onclick="openCert('Government Service','National Economic Census 2026 — Enumerator Certificate','Central Bureau of Statistics, Government of Nepal','April – June 2026','fas fa-landmark','Official government appointment as a census enumerator for the National Economic Census 2026.','images/Certificates/census.jpg')">
+          <div class="cert-photo"><img src="images/Certificates/census.jpg" alt="" loading="lazy"></div>
+          <span class="cert-role">Government Service</span>
+          <h3 class="cert-name">National Economic Census 2026</h3>
+          <p class="cert-issuer">Central Bureau of Statistics</p>
+        </div>
+
+        <div class="cert-card r d1" role="button" tabindex="0"
+          onclick="openCert('International Internship','Nobel Fundamentals Program — Completion Certificate','Global Nobel Internship','2025 / 2026','fas fa-globe','Successfully completed 90 hours of the Nobel Fundamentals Internship Program covering web design, leadership, and communication.','images/Certificates/nobel.pdf')">
+          <div class="cert-photo"><i class="fas fa-globe"></i></div>
+          <span class="cert-role">International Internship</span>
+          <h3 class="cert-name">Nobel Fundamentals — 90 Hours</h3>
+          <p class="cert-issuer">Global Nobel Internship</p>
+        </div>
+
+        <div class="cert-card r d2" role="button" tabindex="0"
+          onclick="openCert('Conference','Khwopa CEEL 2026 — Participation Certificate','Khwopa Engineering College','2026','fas fa-microphone','Participated in the National Conference on Computer, Electrical, Electronics and Communication Engineering.','images/Certificates/khec-ceel.jpeg')">
+          <div class="cert-photo"><img src="images/Certificates/khec-ceel.jpeg" alt="" loading="lazy"></div>
+          <span class="cert-role">Conference</span>
+          <h3 class="cert-name">Khwopa CEEL 2026</h3>
+          <p class="cert-issuer">Khwopa Engineering College</p>
+        </div>
+
+        <div class="cert-card r d3" role="button" tabindex="0"
+          onclick="openCert('Exhibition','National Exhibition — CLOCK IT!! Aarohan 2.0','Khwopa Engineering College, Nepal','2026','fas fa-trophy','Recognized for exhibiting and live-demonstrating CLOCKIT!! — an interactive face puzzle project powered by webcam and MediaPipe hand tracking at a national-level exhibition.','images/Certificates/national-exhibition.jpeg')">
+          <div class="cert-photo"><img src="images/Certificates/national-exhibition.jpeg" alt="" loading="lazy"></div>
+          <span class="cert-role">Exhibition</span>
+          <h3 class="cert-name">National Exhibition — Appreciation</h3>
+          <p class="cert-issuer">Khwopa Engineering College</p>
+        </div>
+
+        <div class="cert-card r" id="cert-unesco" role="button" tabindex="0"
+          onclick="openCert('Hackathon','UNESCO Youth Hackathon 2026 — Certificate of Participation','UNESCO · Global Media and Information Literacy (MIL) Week','2026','fas fa-globe','Participated in UNESCO Youth Hackathon 2026 under the theme &quot;Play Your Part: Youth Designing the Future of Media and Information Literacy (MIL)&quot; — a global initiative empowering youth to create practical solutions for misinformation, online hate, and digital literacy challenges.','images/Certificates/unesco.pdf')">
+          <div class="cert-photo"><i class="fas fa-earth-asia"></i></div>
+          <span class="cert-role">Hackathon</span>
+          <h3 class="cert-name">UNESCO Youth Hackathon 2026</h3>
+          <p class="cert-issuer">UNESCO · Global MIL Week</p>
+        </div>
+
+        <div class="cert-card r d1" id="cert-embark" role="button" tabindex="0"
+          onclick="openCert('Hackathon','Embark Innovation Hackathon 2026 — Certificate of Participation','Embark College','27–29 July 2026','fas fa-award','Selected among 125 teams for the 3-day Embark Community Innovation Hackathon 2026 at Embark College, turning ideas into solutions for real-world community challenges.','images/hack/embark_hack.jpeg')">
+          <div class="cert-photo"><img src="images/hack/embark_hack.jpeg" alt="" loading="lazy"></div>
+          <span class="cert-role">Hackathon</span>
+          <h3 class="cert-name">Embark Innovation Hackathon</h3>
+          <p class="cert-issuer">Embark College · 27–29 July 2026</p>
+        </div>
+
+        <div class="cert-card r d2" id="cert-kathfest" role="button" tabindex="0"
+          onclick="openCert('Hackathon','Kathfest 3.0 — Hackathon 3.0 Certificate of Participation','Kathford International College of Engineering and Management','2026','fas fa-code-branch','Participated in Kathfest 3.0 Hackathon 3.0 — a 36-hour coding marathon where innovators built and collaborated to solve real-world challenges at Kathford International College of Engineering and Management.','images/hack/kath_hack.jpeg')">
+          <div class="cert-photo"><img src="images/hack/kath_hack.jpeg" alt="" loading="lazy"></div>
+          <span class="cert-role">Hackathon</span>
+          <h3 class="cert-name">Kathfest 3.0 — Hackathon 3.0</h3>
+          <p class="cert-issuer">Kathford International College</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SKILLS ═══════════ -->
+    <section class="section" id="skills">
+      <div class="section-head r">
+        <h2 class="section-title">Skills &amp; Tools</h2>
+        <a href="https://github.com/shronal" target="_blank" rel="noopener" class="section-more">See the Code →</a>
+      </div>
+
+      <div class="logo-row r">
+        <div class="logo-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
+        <div class="logo-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+        <div class="logo-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+        <div class="logo-item"><i class="fab fa-python"></i><span>Python</span></div>
+        <div class="logo-item"><i class="fas fa-server"></i><span>Django</span></div>
+        <div class="logo-item"><i class="fas fa-database"></i><span>PostgreSQL</span></div>
+        <div class="logo-item"><i class="fas fa-code"></i><span>C++</span></div>
+        <div class="logo-item"><i class="fab fa-bootstrap"></i><span>Bootstrap</span></div>
+        <div class="logo-item"><i class="fab fa-github"></i><span>Git</span></div>
+      </div>
+
+      <div class="cols">
+        <div class="col r">
+          <span class="col-index">01</span>
+          <h3 class="col-name">Frontend</h3>
+          <div class="fact-list">
+            <div class="fact-row"><span class="fact-label">HTML5 &amp; CSS3</span></div>
+            <div class="fact-row"><span class="fact-label">JavaScript</span></div>
+            <div class="fact-row"><span class="fact-label">Responsive Design</span></div>
+            <div class="fact-row"><span class="fact-label">Bootstrap</span></div>
+            <div class="fact-row"><span class="fact-label">UI/UX Design</span></div>
+          </div>
+        </div>
+        <div class="col r d1">
+          <span class="col-index">02</span>
+          <h3 class="col-name">Backend</h3>
+          <div class="fact-list">
+            <div class="fact-row"><span class="fact-label">Django Framework</span></div>
+            <div class="fact-row"><span class="fact-label">Python</span></div>
+            <div class="fact-row"><span class="fact-label">PostgreSQL</span></div>
+            <div class="fact-row"><span class="fact-label">SQLite</span></div>
+            <div class="fact-row"><span class="fact-label">RESTful APIs</span></div>
+          </div>
+        </div>
+        <div class="col r d2">
+          <span class="col-index">03</span>
+          <h3 class="col-name">Languages</h3>
+          <div class="fact-list">
+            <div class="fact-row"><span class="fact-label">C++</span></div>
+            <div class="fact-row"><span class="fact-label">Python</span></div>
+            <div class="fact-row"><span class="fact-label">JavaScript</span></div>
+            <div class="fact-row"><span class="fact-label">Data Structures</span></div>
+            <div class="fact-row"><span class="fact-label">Algorithms</span></div>
+          </div>
+        </div>
+        <div class="col r d3">
+          <span class="col-index">04</span>
+          <h3 class="col-name">Tools &amp; Tech</h3>
+          <div class="fact-list">
+            <div class="fact-row"><span class="fact-label">Git &amp; GitHub</span></div>
+            <div class="fact-row"><span class="fact-label">VS Code</span></div>
+            <div class="fact-row"><span class="fact-label">Dev C++</span></div>
+            <div class="fact-row"><span class="fact-label">Graphics.h</span></div>
+            <div class="fact-row"><span class="fact-label">Command Line</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ABOUT ═══════════ -->
+    <section class="section section-alt" id="about">
+      <div class="section-head r">
+        <h2 class="section-title">About Me</h2>
+        <a href="doc/resume_shronal.pdf" target="_blank" class="section-more">Download Résumé →</a>
+      </div>
+
+      <div class="about-layout">
+        <div class="r">
+          <div class="about-art tri-field">
+            <div class="about-art-inner">
+              <div class="about-art-mono">श्रोनाल</div>
+              <div class="about-art-sub">Shronal Duwal</div>
+            </div>
+          </div>
+          <p class="img-cap">Kathmandu · 2026</p>
+        </div>
+
+        <div class="about-body r d1">
+          <p class="eyelet">The Person Behind the Code</p>
+          <p class="body-p"><strong>Who am I?</strong> A computer engineering student from Nepal, pursuing my Bachelor's
+            degree at Khwopa Engineering College, with a strong interest in web development, UI/UX design and software
+            engineering.</p>
+          <p class="body-p"><strong>My journey.</strong> I've built projects ranging from C++ desktop apps to full-stack Django
+            systems. I completed an international 90-hour leadership internship and served as a government enumerator
+            for Nepal's National Economic Census 2026.</p>
+          <p class="body-p"><strong>What drives me.</strong> I want to build digital solutions that matter. I enjoy
+            collaborating, contributing to open source and pushing my own limits, one project at a time.</p>
+
+          <div class="fact-list">
+            <div class="fact-row"><span class="fact-label">Education</span><span class="fact-val">B.E. Computer Engineering, KhEC</span></div>
+            <div class="fact-row"><span class="fact-label">Currently</span><span class="fact-val">8th Semester</span></div>
+            <div class="fact-row"><span class="fact-label">Based In</span><span class="fact-val">Kathmandu, Nepal</span></div>
+            <div class="fact-row"><span class="fact-label">Focus</span><span class="fact-val">Web Dev &amp; Software Engineering</span></div>
+          </div>
+
+          <div class="tag-row">
+            <span class="tag">Web Development</span><span class="tag">UI/UX</span><span class="tag">Open Source</span><span class="tag">Software Engineering</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT ═══════════ -->
+    <section class="section" id="contact">
+      <div class="contact-layout">
+        <div class="r">
+          <p class="eyelet" style="margin-bottom:1rem;">Contact</p>
+          <h2 class="contact-headline">Let's Work<br>Together</h2>
+          <p class="contact-desc">I'm open to new projects, internships, opportunities and collaborations. Send a message
+            and I'll get back to you.</p>
+          <div class="contact-direct">
+            <p class="contact-direct-label">Direct</p>
+            <a href="mailto:shronalduwal999@gmail.com" class="contact-direct-val">shronalduwal999@gmail.com</a>
+            <div class="action-row">
+              <a href="https://wa.me/9779861287028?text=Hi%20Shronal%2C%20I%20would%20like%20to%20connect%20with%20you!" target="_blank" rel="noopener" class="pill"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+              <a href="https://www.linkedin.com/in/shronal-d-38b0a8301/" target="_blank" rel="noopener" class="pill"><i class="fab fa-linkedin"></i> LinkedIn</a>
+              <a href="https://github.com/shronal" target="_blank" rel="noopener" class="pill"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form r d1" id="contactForm">
+          <div class="field-row">
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-org">Organization (optional)</label>
+            <input id="cf-org" name="org" type="text" placeholder="Company / college / team">
+          </div>
+          <div class="field">
+            <label for="cf-msg">Message</label>
+            <textarea id="cf-msg" name="message" placeholder="Tell me about your project or opportunity" required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+          <p class="form-note">This opens your email app with the message filled in.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <p class="footer-mark">Portfolio · Official</p>
+        <p class="footer-name">Shronal Duwal</p>
+        <p class="footer-origin">▲ Kathmandu, Nepal · Computer Engineering</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/shronal" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/shronal-d-38b0a8301/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/shronalduwal/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/shronalduwal" target="_blank" rel="noopener">Facebook</a>
+        <a href="doc/resume_shronal.pdf" target="_blank">Résumé</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Shronal Duwal. All rights reserved.</span>
+      <span>Built with HTML, CSS &amp; JavaScript</span>
+    </div>
+  </footer>
+
+  <!-- ═══════════ CERTIFICATE MODAL ═══════════ -->
+  <div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="cert-modal-backdrop" onclick="closeCert()"></div>
+    <div class="cert-modal-box">
+      <button class="cert-modal-close" onclick="closeCert()" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="cert-modal-img-wrap" id="modal-img-wrap">
+        <img class="cert-modal-img" id="modal-cert-img" alt="Certificate" onclick="openLightbox()">
+        <embed class="cert-modal-pdf" id="modal-cert-pdf" type="application/pdf">
+      </div>
+      <div class="cert-modal-icon" id="modal-icon-wrap"><i id="modal-icon" class="fas fa-landmark"></i></div>
+      <p class="cert-modal-type" id="modal-type"></p>
+      <h2 class="cert-modal-title" id="modal-title"></h2>
+      <p class="cert-modal-issuer" id="modal-issuer"></p>
+      <div class="cert-modal-meta">
+        <div class="cert-modal-row"><i class="fas fa-calendar-alt"></i><span id="modal-date"></span></div>
+        <div class="cert-modal-row"><i class="fas fa-info-circle"></i><span id="modal-desc"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ PROJECT MODAL ═══════════ -->
+  <div class="cert-modal" id="projModal" role="dialog" aria-modal="true" aria-labelledby="proj-title">
+    <div class="cert-modal-backdrop" onclick="closeProject()"></div>
+    <div class="cert-modal-box proj-modal-box">
+      <button class="cert-modal-close" onclick="closeProject()" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="cert-modal-img-wrap" id="proj-media-wrap">
+        <video id="proj-video" controls></video>
+        <img class="cert-modal-img" id="proj-image" alt="Project screenshot" onclick="openLightbox('proj-image')">
+        <div class="proj-gallery-controls" id="proj-gallery-controls">
+          <button class="proj-gallery-btn prev" onclick="galleryNav(-1, event)" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+          <button class="proj-gallery-btn next" onclick="galleryNav(1, event)" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+          <div class="proj-gallery-counter" id="proj-gallery-counter"></div>
+        </div>
+      </div>
+      <p class="cert-modal-type">Project</p>
+      <h2 class="cert-modal-title" id="proj-title"></h2>
+      <p class="cert-modal-issuer" id="proj-desc"></p>
+      <div class="project-tech" id="proj-tech" style="margin-bottom:1.4rem;"></div>
+      <a href="#" id="proj-github" target="_blank" rel="noopener" class="project-link">View Code →</a>
+    </div>
+  </div>
+
+  <!-- ═══════════ LIGHTBOX ═══════════ -->
+  <div class="cert-lightbox" id="certLightbox" onclick="closeLightbox()">
+    <button class="cert-lightbox-close" onclick="closeLightbox()" aria-label="Close"><i class="fas fa-times"></i></button>
+    <img id="lightbox-img" src="" alt="Full view">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
