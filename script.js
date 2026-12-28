@@ -50,6 +50,59 @@ const revealObs = new IntersectionObserver(entries => {
 }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 document.querySelectorAll('.r').forEach(el => revealObs.observe(el));
 
+// ── FEATURED PROJECT CAROUSEL (auto-swipes right every 2.5s)
+(() => {
+  const root = document.getElementById('featureCarousel');
+  if (!root) return;
+  const slides = [...root.querySelectorAll('.feature-slide')];
+  const dots = [...root.querySelectorAll('.feature-dot')];
+  const nowEl = document.getElementById('featureNow');
+  let current = 0;
+
+  function setFocusable(slide, on) {
+    slide.setAttribute('aria-hidden', String(!on));
+    slide.querySelectorAll('a, button, [role="button"]').forEach(el => el.tabIndex = on ? 0 : -1);
+  }
+
+  function go(next) {
+    if (next === current) return;
+    const prev = slides[current];
+    prev.classList.remove('is-active');
+    prev.classList.add('is-leaving');
+    setFocusable(prev, false);
+    setTimeout(() => prev.classList.remove('is-leaving'), 900);
+
+    slides[next].classList.remove('is-leaving');
+    slides[next].classList.add('is-active');
+    setFocusable(slides[next], true);
+
+    dots.forEach((d, i) => {
+      d.classList.remove('is-active');
+      d.setAttribute('aria-selected', String(i === next));
+    });
+    void dots[next].offsetWidth; // restart the fill animation
+    dots[next].classList.add('is-active');
+
+    current = next;
+    nowEl.textContent = String(next + 1).padStart(2, '0');
+  }
+
+  // the active dot's fill animation doubles as the timer
+  dots.forEach((d, i) => {
+    d.addEventListener('animationend', () => go((current + 1) % slides.length));
+    d.addEventListener('click', () => go(i));
+  });
+
+  // pause on hover / keyboard focus / when off-screen
+  let hover = false, focus = false, visible = true;
+  const sync = () => root.classList.toggle('paused', hover || focus || !visible);
+  root.addEventListener('mouseenter', () => { hover = true; sync(); });
+  root.addEventListener('mouseleave', () => { hover = false; sync(); });
+  root.addEventListener('focusin', () => { focus = true; sync(); });
+  root.addEventListener('focusout', e => { focus = root.contains(e.relatedTarget); sync(); });
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; sync(); }).observe(root);
+})();
+
 // ── KEYBOARD support for div[role=button]
 document.querySelectorAll('[role="button"][tabindex]').forEach(el => {
   el.addEventListener('keydown', e => {

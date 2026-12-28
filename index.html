@@ -110,32 +110,126 @@
         <a href="https://github.com/shronal" target="_blank" rel="noopener" class="section-more">All on GitHub →</a>
       </div>
 
-      <div class="feature-layout">
-        <div class="art-box tri-field r" role="button" tabindex="0" aria-label="Open KhEC Chatbot gallery"
-          onclick="openProject('gallery','KhEC Chatbot','A web-based academic assistance platform developed using Django that combines a college chatbot with an automated question-paper generator for Khwopa Engineering College.',['Django','OpenAI','PostgreSQL'],'',['images/khec_chatbot/chatbot (1).png','images/khec_chatbot/chatbot (2).png','images/khec_chatbot/chatbot (3).png','images/khec_chatbot/chatbot (4).png','images/khec_chatbot/chatbot (5).png','images/khec_chatbot/chatbot (6).png','images/khec_chatbot/chatbot (7).png','images/khec_chatbot/chatbot (8).png','images/khec_chatbot/chatbot (9).png','images/khec_chatbot/chatbot (10).png','images/khec_chatbot/chatbot (11).png'])">
-          <img src="images/khec_chatbot/chatbot (1).png" alt="" loading="lazy">
-          <div class="art-body">
-            <div class="art-mark">▲</div>
-            <div class="art-eyelet">Featured Build · 2026</div>
-            <div class="art-title">KhEC<br>Chatbot</div>
-            <div class="art-sub">Django · OpenAI</div>
+      <div class="feature-carousel r" id="featureCarousel" aria-roledescription="carousel" aria-label="Featured projects">
+        <div class="feature-track">
+
+          <div class="feature-layout feature-slide is-active" aria-roledescription="slide" aria-label="1 of 4">
+            <div class="art-box tri-field" role="button" tabindex="0" aria-label="Open KhEC Chatbot gallery"
+              onclick="openProject('gallery','KhEC Chatbot','A web-based academic assistance platform developed using Django that combines a college chatbot with an automated question-paper generator for Khwopa Engineering College.',['Django','OpenAI','PostgreSQL'],'',['images/khec_chatbot/chatbot (1).png','images/khec_chatbot/chatbot (2).png','images/khec_chatbot/chatbot (3).png','images/khec_chatbot/chatbot (4).png','images/khec_chatbot/chatbot (5).png','images/khec_chatbot/chatbot (6).png','images/khec_chatbot/chatbot (7).png','images/khec_chatbot/chatbot (8).png','images/khec_chatbot/chatbot (9).png','images/khec_chatbot/chatbot (10).png','images/khec_chatbot/chatbot (11).png'])">
+              <img src="images/khec_chatbot/chatbot (1).png" alt="" loading="lazy">
+              <div class="art-body">
+                <div class="art-mark">▲</div>
+                <div class="art-eyelet">Featured Build · 2026</div>
+                <div class="art-title">KhEC<br>Chatbot</div>
+                <div class="art-sub">Django · OpenAI</div>
+              </div>
+            </div>
+            <div class="feature-copy">
+              <p class="eyelet">Latest Project · Django + OpenAI</p>
+              <h3 class="feature-title">KhEC Chatbot</h3>
+              <p class="feature-meta">College chatbot + automated question-paper generator</p>
+              <p class="body-p">A web-based academic assistance platform built with Django. It combines a college chatbot
+                with an automated question-paper generator for <strong>Khwopa Engineering College</strong>.</p>
+              <div class="tag-row">
+                <span class="tag">Django</span><span class="tag">OpenAI</span><span class="tag">PostgreSQL</span>
+              </div>
+              <div class="action-row">
+                <button class="pill solid" onclick="this.closest('.feature-slide').querySelector('.art-box').click()"><i class="fas fa-images"></i> View Gallery</button>
+                <a href="https://github.com/shronal" target="_blank" rel="noopener" class="pill"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
           </div>
+
+          <div class="feature-layout feature-slide" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
+            <div class="art-box tri-field" role="button" tabindex="-1" aria-label="Watch The Retrieval Hub demo"
+              onclick="document.getElementById('proj-retrieval').click()">
+              <div class="art-body">
+                <div class="art-mark">▲</div>
+                <div class="art-eyelet">Featured Build · Web App</div>
+                <div class="art-title">Retrieval<br>Hub</div>
+                <div class="art-sub">Django · PostgreSQL</div>
+              </div>
+            </div>
+            <div class="feature-copy">
+              <p class="eyelet">Web App · Django + PostgreSQL</p>
+              <h3 class="feature-title">The Retrieval Hub</h3>
+              <p class="feature-meta">Lost-and-found platform</p>
+              <p class="body-p">A lost-and-found web application where users can <strong>post, search and claim</strong>
+                lost or found items, helping belongings find their way back to their owners.</p>
+              <div class="tag-row">
+                <span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">HTML/CSS</span>
+              </div>
+              <div class="action-row">
+                <button class="pill solid" tabindex="-1" onclick="document.getElementById('proj-retrieval').click()"><i class="fas fa-play"></i> Watch Demo</button>
+                <a href="https://github.com/shronal/retrieval_hub/" target="_blank" rel="noopener" class="pill" tabindex="-1"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-layout feature-slide" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true">
+            <div class="art-box tri-field" role="button" tabindex="-1" aria-label="Open KhEC Event Flow gallery"
+              onclick="document.getElementById('proj-ems').click()">
+              <img src="images/ems/ems1.png" alt="" loading="lazy">
+              <div class="art-body">
+                <div class="art-mark">▲</div>
+                <div class="art-eyelet">Featured Build · Events</div>
+                <div class="art-title">Event<br>Flow</div>
+                <div class="art-sub">Django · Bootstrap</div>
+              </div>
+            </div>
+            <div class="feature-copy">
+              <p class="eyelet">Management System · Django</p>
+              <h3 class="feature-title">KhEC Event Flow</h3>
+              <p class="feature-meta">College event management system</p>
+              <p class="body-p">An event management system for college-level events with separate
+                <strong>admin, organizer and user</strong> roles for planning, registration and coordination.</p>
+              <div class="tag-row">
+                <span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">Bootstrap</span>
+              </div>
+              <div class="action-row">
+                <button class="pill solid" tabindex="-1" onclick="document.getElementById('proj-ems').click()"><i class="fas fa-images"></i> View Gallery</button>
+                <a href="https://github.com/shronal/khec_ems" target="_blank" rel="noopener" class="pill" tabindex="-1"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-layout feature-slide" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true">
+            <div class="art-box tri-field" role="button" tabindex="-1" aria-label="Open Hotel Vehicle Reservation gallery"
+              onclick="document.getElementById('proj-reservation').click()">
+              <img src="images/c++/a (1).jpg" alt="" loading="lazy">
+              <div class="art-body">
+                <div class="art-mark">▲</div>
+                <div class="art-eyelet">Featured Build · C++</div>
+                <div class="art-title">Vehicle<br>Reservation</div>
+                <div class="art-sub">C++ · Graphics.h</div>
+              </div>
+            </div>
+            <div class="feature-copy">
+              <p class="eyelet">Desktop App · C++ Graphics</p>
+              <h3 class="feature-title">Hotel Vehicle Reservation</h3>
+              <p class="feature-meta">Graphics-based booking system</p>
+              <p class="body-p">A C++ reservation system for managing hotel vehicle bookings, with an
+                <strong>interactive GUI</strong> built on graphics.h and core data-structure logic underneath.</p>
+              <div class="tag-row">
+                <span class="tag">C++</span><span class="tag">Graphics.h</span><span class="tag">DSA</span>
+              </div>
+              <div class="action-row">
+                <button class="pill solid" tabindex="-1" onclick="document.getElementById('proj-reservation').click()"><i class="fas fa-images"></i> View Gallery</button>
+                <a href="https://github.com/shronal/reservationsystem/" target="_blank" rel="noopener" class="pill" tabindex="-1"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
         </div>
 
-        <div class="feature-copy r d1">
-          <p class="eyelet">Latest Project · Django + OpenAI</p>
-          <h3 class="feature-title">KhEC Chatbot</h3>
-          <p class="feature-meta">College chatbot + automated question-paper generator</p>
-          <p class="body-p">A web-based academic assistance platform built with Django. It combines a college chatbot
-            with an automated question-paper generator for <strong>Khwopa Engineering College</strong>.</p>
-          <div class="tag-row">
-            <span class="tag">Django</span><span class="tag">OpenAI</span><span class="tag">PostgreSQL</span>
+        <div class="feature-controls">
+          <div class="feature-dots" role="tablist" aria-label="Choose featured project">
+            <button class="feature-dot is-active" role="tab" aria-label="Project 1" aria-selected="true"></button>
+            <button class="feature-dot" role="tab" aria-label="Project 2" aria-selected="false"></button>
+            <button class="feature-dot" role="tab" aria-label="Project 3" aria-selected="false"></button>
+            <button class="feature-dot" role="tab" aria-label="Project 4" aria-selected="false"></button>
           </div>
-          <div class="action-row">
-            <button class="pill solid"
-              onclick="document.querySelector('#projects .art-box').click()"><i class="fas fa-images"></i> View Gallery</button>
-            <a href="https://github.com/shronal" target="_blank" rel="noopener" class="pill"><i class="fab fa-github"></i> GitHub</a>
-          </div>
+          <span class="feature-count"><span id="featureNow">01</span> / 04</span>
         </div>
       </div>
 
@@ -144,28 +238,28 @@
       </div>
 
       <div class="list-table">
-        <div class="list-row r" role="button" tabindex="0"
+        <div class="list-row r" id="proj-retrieval" role="button" tabindex="0"
           onclick="openProject('video','The Retrieval Hub','A comprehensive lost and found web application allowing users to post, search, and claim lost or found items.',['Django','PostgreSQL','HTML/CSS'],'https://github.com/shronal/retrieval_hub/','videos/laf.mp4')">
           <span class="list-play">▶</span>
           <span class="list-name">The Retrieval Hub<span class="list-desc">Lost-and-found web app: post, search and claim items.</span></span>
           <span class="list-meta">Django · PostgreSQL</span>
           <span class="list-badge">Demo Video</span>
         </div>
-        <div class="list-row r" role="button" tabindex="0"
+        <div class="list-row r" id="proj-ems" role="button" tabindex="0"
           onclick="openProject('gallery','KhEC Event Flow','A comprehensive event management system for college-level events with admin, organizer, and user roles.',['Django','PostgreSQL','Bootstrap'],'https://github.com/shronal/khec_ems',['images/ems/ems (2).png','images/ems/ems (3).png','images/ems/ems (4).png','images/ems/ems (5).png','images/ems/ems1.png','images/ems/ems (7).png','images/ems/ems (8).png','images/ems/ems (9).png','images/ems/ems (10).png'])">
           <span class="list-play">▶</span>
           <span class="list-name">KhEC Event Flow<span class="list-desc">College event management with admin, organizer and user roles.</span></span>
           <span class="list-meta">Django · Bootstrap</span>
           <span class="list-badge">Gallery</span>
         </div>
-        <div class="list-row r" role="button" tabindex="0"
+        <div class="list-row r" id="proj-reservation" role="button" tabindex="0"
           onclick="openProject('gallery','Hotel Vehicle Reservation','A C++ graphics-based reservation system for managing vehicle bookings in hotels with interactive GUI.',['C++','Graphics.h','DSA'],'https://github.com/shronal/reservationsystem/',['images/c++/a (1).jpg','images/c++/a (2).jpg','images/c++/a (3).jpg','images/c++/a (4).jpg','images/c++/a (5).jpg','images/c++/a (6).jpg','images/c++/a (7).jpg','images/c++/a (8).jpg','images/c++/a (9).jpg','images/c++/a (10).jpg','images/c++/a (11).jpg','images/c++/a (12).jpg','images/c++/a (13).jpg','images/c++/a (14).jpg','images/c++/a (15).jpg','images/c++/a (16).jpg','images/c++/a (17).jpg','images/c++/a (18).jpg','images/c++/a (19).jpg','images/c++/a (20).jpg','images/c++/a (21).jpg','images/c++/a (22).jpg','images/c++/a (23).jpg','images/c++/a (24).jpg','images/c++/a (25).jpg','images/c++/a (26).jpg','images/c++/a (27).jpg','images/c++/a (28).jpg','images/c++/a (29).jpg','images/c++/a (30).jpg','images/c++/a (31).jpg','images/c++/a (32).jpg','images/c++/a (33).jpg','images/c++/a (34).jpg','images/c++/a (35).jpg','images/c++/a (36).jpg','images/c++/a (37).jpg','images/c++/a (38).jpg'])">
           <span class="list-play">▶</span>
           <span class="list-name">Hotel Vehicle Reservation<span class="list-desc">C++ graphics-based booking system with an interactive GUI.</span></span>
           <span class="list-meta">C++ · Graphics.h</span>
           <span class="list-badge">Gallery</span>
         </div>
-        <div class="list-row r" role="button" tabindex="0"
+        <div class="list-row r" id="proj-tree" role="button" tabindex="0"
           onclick="openProject('video','Tree Traversal Visualizer','An interactive DSA visualizer demonstrating binary tree traversals with graphics.h.',['C++','Graphics','DSA'],'https://github.com/shronal/tree_traversal','videos/tree.mp4')">
           <span class="list-play">▶</span>
           <span class="list-name">Tree Traversal Visualizer<span class="list-desc">Interactive DSA visualizer for binary tree traversals.</span></span>
@@ -246,30 +340,67 @@
       </div>
     </section>
 
+    <!-- ═══════════ GOVERNMENT & PROFESSIONAL WORK ═══════════ -->
+    <section class="section gov" id="experience">
+      <div class="gov-head r">
+        <span class="gov-eyebrow">Work Experience</span>
+        <h2 class="gov-title">Government &amp; Professional Work</h2>
+      </div>
+
+      <div class="gov-grid">
+        <article class="gov-card r">
+          <div class="gov-card-top">
+            <span class="gov-icon"><i class="fas fa-landmark"></i></span>
+            <div>
+              <h3 class="gov-name">Census Enumerator</h3>
+              <span class="gov-org">Central Bureau of Statistics · Government of Nepal</span>
+            </div>
+          </div>
+          <p class="gov-bio">Appointed by the Government of Nepal to participate in the <strong>National Economic Census 2026</strong>
+            — a landmark nationwide effort documenting Nepal's economic structure, workforce distribution, and business
+            landscape. The role demanded accuracy, field discipline, and civic responsibility across more than two months
+            of active enumeration work.</p>
+          <div class="gov-facts">
+            <div class="gov-fact"><i class="fas fa-calendar-days"></i><div><span class="gov-fact-label">Start</span><span class="gov-fact-val">15 April 2026</span></div></div>
+            <div class="gov-fact"><i class="fas fa-calendar-check"></i><div><span class="gov-fact-label">End</span><span class="gov-fact-val">21 June 2026</span></div></div>
+            <div class="gov-fact"><i class="fas fa-clock"></i><div><span class="gov-fact-label">Duration</span><span class="gov-fact-val">~2.5 Months</span></div></div>
+            <div class="gov-fact"><i class="fas fa-location-dot"></i><div><span class="gov-fact-label">Location</span><span class="gov-fact-val">Nepal</span></div></div>
+          </div>
+          <span class="gov-status">Service Completed</span>
+        </article>
+
+        <article class="gov-card r d1">
+          <div class="gov-card-top">
+            <span class="gov-icon"><i class="fas fa-landmark"></i></span>
+            <div>
+              <h3 class="gov-name">Full Stack Developer</h3>
+              <span class="gov-org">Securities Board of Nepal (SEBON) · Government of Nepal</span>
+            </div>
+          </div>
+          <p class="gov-bio">Worked at <strong>SEBON</strong>, the regulatory authority for Nepal's securities market, as a Full Stack
+            Developer. Contributed to web-based systems and supported digital solutions that help improve organizational
+            workflows, operational efficiency, and secure access to information within a government institution.</p>
+          <div class="gov-facts">
+            <div class="gov-fact"><i class="fas fa-briefcase"></i><div><span class="gov-fact-label">Role</span><span class="gov-fact-val">Full Stack Developer</span></div></div>
+            <div class="gov-fact"><i class="fas fa-building-columns"></i><div><span class="gov-fact-label">Organization</span><span class="gov-fact-val">SEBON</span></div></div>
+            <div class="gov-fact"><i class="fas fa-shield-halved"></i><div><span class="gov-fact-label">Sector</span><span class="gov-fact-val">Government</span></div></div>
+            <div class="gov-fact"><i class="fas fa-location-dot"></i><div><span class="gov-fact-label">Location</span><span class="gov-fact-val">Nepal</span></div></div>
+          </div>
+          <span class="gov-status">Professional Experience</span>
+        </article>
+      </div>
+    </section>
+
     <!-- ═══════════ EXPERIENCE ═══════════ -->
-    <section class="section" id="experience">
+    <section class="section" id="more-experience">
       <div class="section-head r">
-        <h2 class="section-title">Experience</h2>
+        <h2 class="section-title">More Experience</h2>
         <a href="doc/resume_shronal.pdf" target="_blank" class="section-more">Résumé →</a>
       </div>
 
       <div class="cols">
         <article class="col r">
-          <span class="col-index">01 · Professional</span>
-          <h3 class="col-name">Full Stack Developer</h3>
-          <span class="col-role">SEBON · Government of Nepal</span>
-          <p class="col-bio">Worked at <strong>SEBON</strong>, the regulator for Nepal's securities market, building web-based
-            systems and digital solutions that improve workflows, operational efficiency and secure access to
-            information in a government institution.</p>
-          <div class="fact-list">
-            <div class="fact-row"><span class="fact-label">Sector</span><span class="fact-val">Government</span></div>
-            <div class="fact-row"><span class="fact-label">Location</span><span class="fact-val">Nepal</span></div>
-          </div>
-          <span class="status">Professional Experience</span>
-        </article>
-
-        <article class="col r d1">
-          <span class="col-index">02 · Internship</span>
+          <span class="col-index">01 · Internship</span>
           <h3 class="col-name">Intern — Full Stack Developer</h3>
           <span class="col-role">Securities Board of Nepal (SEBON)</span>
           <p class="col-bio">Hands-on exposure to the capital market, securities regulation, investor protection and
@@ -281,23 +412,8 @@
           <span class="status live">Currently Ongoing</span>
         </article>
 
-        <article class="col r d2">
-          <span class="col-index">03 · Government Service</span>
-          <h3 class="col-name">Census Enumerator</h3>
-          <span class="col-role">Central Bureau of Statistics</span>
-          <p class="col-bio">Appointed for the <strong>National Economic Census 2026</strong>, a nationwide effort documenting
-            Nepal's economic structure, workforce and business landscape. The work called for accuracy, field
-            discipline and civic responsibility.</p>
-          <div class="fact-list">
-            <div class="fact-row"><span class="fact-label">Start</span><span class="fact-val">15 April 2026</span></div>
-            <div class="fact-row"><span class="fact-label">End</span><span class="fact-val">21 June 2026</span></div>
-            <div class="fact-row"><span class="fact-label">Duration</span><span class="fact-val">~2.5 months</span></div>
-          </div>
-          <span class="status">Service Completed</span>
-        </article>
-
-        <article class="col r d3">
-          <span class="col-index">04 · International</span>
+        <article class="col r d1">
+          <span class="col-index">02 · International</span>
           <h3 class="col-name">Leadership &amp; Technical Intern</h3>
           <span class="col-role">Global Nobel Internship</span>
           <p class="col-bio">Completed the <strong>90-hour Nobel Fundamentals Program</strong>, an international
