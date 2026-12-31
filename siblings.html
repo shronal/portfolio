@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy New Year 2027, siblings</title>
+  <meta name="description" content="A New Year 2027 wish for my brothers and sisters.">
+  <!-- Family photos: keep this page out of search results. -->
+  <meta name="robots" content="noindex, noimageindex">
+  <meta name="theme-color" content="#060507">
+  <link rel="icon" type="image/png" href="images/wbi.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* Each section borrows the wall colour of the photos in it: night, wood, party wall, morning. */
+    :root {
+      --night: #060507;
+      --wood: #32170b;
+      --lime: #d3eaa2;
+      --sky: #cfe5f1;
+      --cream: #fff3dc;
+      --ink: #1d1a24;
+      --foil-green: #3fc43a;
+      --foil-orange: #ff8a1f;
+      --foil-blue: #2f9bf0;
+      --foil-red: #f2384a;
+      --gutter: clamp(1.1rem, 4vw, 4rem);
+      --gap: clamp(.6rem, 1.4vw, 1.25rem);
+      --display: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--night);
+      color: var(--cream);
+      font: 400 clamp(1.06rem, .98rem + .35vw, 1.25rem)/1.6 "Mukta", system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+    h1, h2, p, figure { margin: 0; }
+    img { display: block; width: 100%; height: auto; }
+    :focus-visible { outline: 3px solid var(--foil-orange); outline-offset: 3px; }
+
+    /* ── Opening ── */
+    .hero { text-align: center; padding-top: clamp(2.5rem, 4vw, 4rem); overflow: hidden; }
+    .hero-text { position: relative; z-index: 1; padding-inline: var(--gutter); }
+    .hero h1 { font: 400 clamp(1.9rem, 4.4vw, 4rem)/1.1 var(--display); }
+    .year {
+      display: block;
+      font-size: clamp(7rem, 17vw, 17rem);
+      line-height: 1;
+    }
+    .year span { display: inline-block; }
+    .year span:nth-child(1) { color: var(--foil-green); --r: -5deg; }
+    .year span:nth-child(2) { color: var(--foil-orange); --r: 3deg; }
+    .year span:nth-child(3) { color: var(--foil-blue); --r: -3deg; }
+    .year span:nth-child(4) { color: var(--foil-red); --r: 6deg; }
+    .year span { transform: rotate(var(--r)); }
+    .countdown { font-weight: 500; font-variant-numeric: tabular-nums; min-height: 1.6em; }
+    .hero-photo {
+      display: block;
+      margin-top: clamp(-13rem, -12vw, -2rem);
+      -webkit-mask-image: linear-gradient(transparent, #000 28%, #000 86%, transparent);
+      mask-image: linear-gradient(transparent, #000 28%, #000 86%, transparent);
+    }
+
+    /* ── Sections ── */
+    section { padding: clamp(3.5rem, 8vw, 7.5rem) var(--gutter); }
+    .inner { max-width: 82rem; margin-inline: auto; }
+    h2 {
+      font: 400 clamp(2rem, 5vw, 4rem)/1.08 var(--display);
+      max-width: 17ch;
+      text-wrap: balance;
+      margin-bottom: clamp(1.5rem, 3vw, 2.75rem);
+    }
+    .wood { background: var(--wood); }
+    .lime { background: var(--lime); color: var(--ink); }
+    .sky { background: var(--sky); color: var(--ink); }
+
+    .letter { padding-top: clamp(2rem, 4vw, 4rem); }
+    .letter .inner {
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: clamp(2rem, 5vw, 5rem);
+      align-items: center;
+    }
+    .letter h2 { margin-bottom: 1.25rem; }
+    .letter p { max-width: 36em; }
+    .letter p + p { margin-top: 1em; }
+
+    /* ── Photos ── */
+    .row { display: grid; gap: var(--gap); align-items: start; }
+    .row + .row, .group + .group { margin-top: clamp(2.5rem, 5vw, 4.5rem); }
+    .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .lead-left { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: end; }
+    .lead-right { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: end; }
+    .photo { display: block; overflow: hidden; border-radius: 6px; cursor: zoom-in; }
+    .photo img { transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+    figcaption { margin-top: .65rem; max-width: 42em; line-height: 1.45; }
+    figcaption b { font-weight: 700; }
+
+    /* ── Closing wishes ── */
+    .wishes { list-style: none; margin: clamp(2.5rem, 5vw, 4.5rem) 0 0; padding: 0; max-width: 46rem; }
+    .wishes li {
+      font-size: clamp(1.25rem, 2.4vw, 1.85rem);
+      line-height: 1.35;
+      padding: .7em 0;
+      border-bottom: 2px solid rgb(29 26 36 / .16);
+    }
+    .signoff { margin-top: clamp(3rem, 6vw, 5rem); }
+    .signoff [lang="ne"] { font-weight: 700; font-size: clamp(1.7rem, 4.6vw, 3.4rem); line-height: 1.35; }
+    .btn {
+      margin-top: 1.5rem;
+      padding: .7em 1.5em;
+      font: 400 1.2rem/1.3 var(--display);
+      color: #fff;
+      background: #c21f33;
+      border: 0;
+      border-radius: 99px;
+      cursor: pointer;
+    }
+    .btn:active { transform: translateY(2px); }
+
+    /* ── Full-size viewer ── */
+    dialog {
+      width: 100vw; height: 100vh; height: 100dvh;
+      max-width: none; max-height: none;
+      margin: 0; padding: 0; border: 0;
+      background: rgb(6 5 7 / .96);
+      color: var(--cream);
+    }
+    dialog img { position: absolute; inset: 4.5rem 1rem; width: calc(100% - 2rem); height: calc(100% - 9rem); object-fit: contain; }
+    dialog button {
+      position: absolute;
+      min-width: 3rem; min-height: 3rem;
+      padding: 0 1.1rem;
+      font: 500 1.05rem/1 "Mukta", system-ui, sans-serif;
+      color: inherit;
+      background: #2a2630;
+      border: 0; border-radius: 99px;
+      cursor: pointer;
+    }
+    .close { top: .75rem; right: 1rem; }
+    .prev { bottom: .75rem; left: 1rem; }
+    .next { bottom: .75rem; right: 1rem; }
+    .count { position: absolute; bottom: 1.35rem; left: 0; right: 0; text-align: center; line-height: 1.2; pointer-events: none; }
+
+    #sparks { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; }
+
+    @media (hover: hover) { .photo:hover img { transform: scale(1.025); } .btn:hover { background: #a61628; } }
+
+    @media (max-width: 720px) {
+      .letter .inner, .two, .three, .lead-left, .lead-right { grid-template-columns: minmax(0, 1fr); }
+      .year { font-size: 34vw; }
+      .hero { padding-top: 4rem; }
+      .hero-photo { width: 118%; max-width: none; margin-left: -6%; margin-top: -8vw; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .year span { animation: leap .9s cubic-bezier(.3, .7, .3, 1) both; }
+      .year span:nth-child(2) { animation-delay: .12s; }
+      .year span:nth-child(3) { animation-delay: .24s; }
+      .year span:nth-child(4) { animation-delay: .36s; }
+      @keyframes leap {
+        0% { transform: translateY(0) rotate(0) scale(1.06, .9); }
+        45% { transform: translateY(-16%) rotate(calc(var(--r) * 2)); }
+        80% { transform: translateY(0) rotate(var(--r)) scale(1.04, .95); }
+        100% { transform: rotate(var(--r)); }
+      }
+    }
+    @media (prefers-reduced-motion: reduce) { .photo img { transition: none; } }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <header class="hero">
+      <div class="hero-text">
+        <h1>Happy New Year
+          <span class="year" role="img" aria-label="2027"><span>2</span><span>0</span><span>2</span><span>7</span></span>
+        </h1>
+        <p class="countdown" id="countdown">To my brothers and sisters</p>
+      </div>
+      <img class="hero-photo" src="images/siblings/jump-1.jpg" width="2200" height="1467" fetchpriority="high"
+        alt="Five of us caught mid-jump in a dark brick square at night, arms in the air">
+    </header>
+
+    <section class="letter">
+      <div class="inner">
+        <div>
+          <h2>To my first friends</h2>
+          <p>Before school friends and work friends, there was us. Sharing one room, one plate and one phone screen, and fighting over all three.</p>
+          <p>We are older now, and busier. It takes more planning to get everyone into one photo. But every time we manage it, somebody still blinks, somebody still pulls a face, and it still feels like home.</p>
+          <p>So before 2027 gets going, here is a look back at us.</p>
+        </div>
+        <figure>
+          <a class="photo" href="images/siblings/huddle.jpg"><img src="images/siblings/huddle.jpg" width="1600" height="1068" alt="Five of us piled together, laughing at something in front of us"></a>
+          <figcaption>Whatever this was, it was very funny.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <div class="inner">
+        <h2>We can sit still for about two photos</h2>
+
+        <figure class="group">
+          <div class="row two">
+            <a class="photo" href="images/siblings/sitting-1.jpg"><img loading="lazy" src="images/siblings/sitting-1.jpg" width="1600" height="1067" alt="Five of us sitting cross-legged in a line on a stone ledge, four wearing masks"></a>
+            <a class="photo" href="images/siblings/sitting-2.jpg"><img loading="lazy" src="images/siblings/sitting-2.jpg" width="1600" height="1067" alt="The same line-up on the ledge, now making peace signs"></a>
+          </div>
+          <figcaption>Photo one, perfectly serious. Photo two, already slipping.</figcaption>
+        </figure>
+
+        <div class="row lead-left group">
+          <figure>
+            <a class="photo" href="images/siblings/jump-2.jpg"><img loading="lazy" src="images/siblings/jump-2.jpg" width="1600" height="1067" alt="Another attempt at the jump, with almost everyone back on the ground"></a>
+            <figcaption>The jump at the top of this page took practice. This was the practice.</figcaption>
+          </figure>
+          <figure>
+            <a class="photo" href="images/siblings/garlands-2018.jpg"><img loading="lazy" src="images/siblings/garlands-2018.jpg" width="1600" height="1200" alt="A night selfie with tika and a flower garland, everyone else gathered around a scooter behind"></a>
+            <figcaption><b>9 November 2018.</b> Tika, garlands and one scooter.</figcaption>
+          </figure>
+        </div>
+
+        <figure class="group">
+          <div class="row three">
+            <a class="photo" href="images/siblings/cake-1.jpg"><img loading="lazy" src="images/siblings/cake-1.jpg" width="1600" height="1200" alt="Five of us crouched on the floor with cream smeared on our faces"></a>
+            <a class="photo" href="images/siblings/cake-2.jpg"><img loading="lazy" src="images/siblings/cake-2.jpg" width="1600" height="1200" alt="The same group, still covered in cream, posing with hand signs"></a>
+            <a class="photo" href="images/siblings/cake-3.jpg"><img loading="lazy" src="images/siblings/cake-3.jpg" width="1600" height="1200" alt="The same group laughing at the camera, faces white with cream"></a>
+          </div>
+          <figcaption><b>27 December 2019.</b> More of it on our faces than on the plates.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wood">
+      <div class="inner">
+        <h2>We do clean up nicely</h2>
+        <figure>
+          <a class="photo" href="images/siblings/dinner-3.jpg"><img loading="lazy" src="images/siblings/dinner-3.jpg" width="1079" height="720" alt="Six of us standing in a row under warm lights in front of a wooden wall with coloured rings"></a>
+        </figure>
+        <figure style="margin-top:var(--gap)">
+          <div class="row two">
+            <a class="photo" href="images/siblings/dinner-1.jpg"><img loading="lazy" src="images/siblings/dinner-1.jpg" width="1079" height="720" alt="A bigger group at the same place, a small child peeking out from the back row"></a>
+            <a class="photo" href="images/siblings/dinner-2.jpg"><img loading="lazy" src="images/siblings/dinner-2.jpg" width="1079" height="720" alt="Seven of us squeezed in close at the same place"></a>
+          </div>
+          <figcaption>Same wall, three line-ups. There is always one more person to fit in.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="lime">
+      <div class="inner">
+        <h2>Nobody's birthday stays quiet</h2>
+        <figure class="group">
+          <div class="row two">
+            <a class="photo" href="images/siblings/birthday-dec-1.jpg"><img loading="lazy" src="images/siblings/birthday-dec-1.jpg" width="1600" height="1197" alt="A birthday selfie around a blue table with a small white cake and foil balloon letters"></a>
+            <a class="photo" href="images/siblings/birthday-dec-2.jpg"><img loading="lazy" src="images/siblings/birthday-dec-2.jpg" width="1600" height="1197" alt="A second selfie of the same birthday table"></a>
+          </div>
+          <figcaption><b>10 December 2021.</b> Small cake, enormous balloons.</figcaption>
+        </figure>
+        <figure class="group">
+          <div class="row two">
+            <a class="photo" href="images/siblings/birthday-jan-1.jpg"><img loading="lazy" src="images/siblings/birthday-jan-1.jpg" width="1600" height="1197" alt="Family packed onto a red sofa under a birthday banner, a heap of torn newspaper on the floor"></a>
+            <a class="photo" href="images/siblings/birthday-jan-2.jpg"><img loading="lazy" src="images/siblings/birthday-jan-2.jpg" width="1600" height="1197" alt="A second selfie of the full sofa and the pile of newspaper"></a>
+          </div>
+          <figcaption><b>7 January 2022.</b> One sofa, everybody on it, and a mountain of newspaper to clean up.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sky">
+      <div class="inner">
+        <h2>Give us a mat and a roof and we're happy</h2>
+        <figure class="group">
+          <a class="photo" href="images/siblings/rooftop.jpg"><img loading="lazy" src="images/siblings/rooftop.jpg" width="960" height="720" style="aspect-ratio:16/10;object-fit:cover;object-position:50% 70%" alt="Seven of us sitting on a patterned mat on a rooftop, making peace signs, with the city behind"></a>
+          <figcaption>The best table in the city is a mat beside the water tank.</figcaption>
+        </figure>
+        <figure class="group">
+          <div class="row two">
+            <a class="photo" href="images/siblings/terrace-1.jpg"><img loading="lazy" src="images/siblings/terrace-1.jpg" width="1600" height="1197" alt="A selfie with family sitting together on a terrace at dusk"></a>
+            <a class="photo" href="images/siblings/terrace-2.jpg"><img loading="lazy" src="images/siblings/terrace-2.jpg" width="1600" height="1197" alt="The same terrace selfie with everyone in the frame"></a>
+          </div>
+          <figcaption><b>5 June 2021.</b> Two tries to get everyone in the frame.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section style="background:var(--cream);color:var(--ink)">
+      <div class="inner">
+        <h2>And look at us now</h2>
+        <figure class="row lead-left">
+          <a class="photo" href="images/siblings/wedding-1.jpg"><img loading="lazy" src="images/siblings/wedding-1.jpg" width="1542" height="1110" alt="Six of us in wedding clothes against green trees, the groom in the middle in a red cap and garlands"></a>
+          <div>
+            <a class="photo" href="images/siblings/wedding-2.jpg"><img loading="lazy" src="images/siblings/wedding-2.jpg" width="1600" height="1067" alt="The same wedding portrait from further back, with guests sitting to one side"></a>
+            <figcaption>From cream on our faces to this. I could not be prouder of us.</figcaption>
+          </div>
+        </figure>
+
+        <ul class="wishes" aria-label="My wishes for us in 2027">
+          <li>May 2027 be kind to every one of you.</li>
+          <li>May the work you are quietly doing finally pay off.</li>
+          <li>May we argue about small things only.</li>
+          <li>And may we all be in the same photo again, soon.</li>
+        </ul>
+
+        <div class="signoff">
+          <p lang="ne">Happy new year 2027!</p>
+          <p>With all love, today and every year after.</p>
+          <button class="btn" id="light" type="button">Light the fireworks</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="viewer" aria-label="Photo viewer">
+    <img alt="">
+    <button class="close" type="button">Close</button>
+    <button class="prev" type="button">Back</button>
+    <p class="count" aria-live="polite"></p>
+    <button class="next" type="button">Next</button>
+  </dialog>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+
+  <script>
+    /* Fireworks: the canvas only animates while sparks are alive. */
+    const canvas = document.getElementById('sparks');
+    const ctx = canvas.getContext('2d');
+    const calm = matchMedia('(prefers-reduced-motion: reduce)');
+    const colours = ['#3fc43a', '#ff8a1f', '#2f9bf0', '#f2384a', '#ffc933'];
+    let sparks = [], running = false, last = 0;
+
+    function resize() {
+      const d = Math.min(devicePixelRatio || 1, 2);
+      canvas.width = innerWidth * d;
+      canvas.height = innerHeight * d;
+      ctx.setTransform(d, 0, 0, d, 0, 0);
+    }
+    addEventListener('resize', resize);
+    resize();
+
+    function burst(x, y) {
+      const colour = colours[Math.floor(Math.random() * colours.length)];
+      const power = Math.min(innerWidth, 900) * .32;
+      for (let i = 0; i < 64; i++) {
+        const a = Math.PI * 2 * i / 64, v = power * (.45 + Math.random() * .55);
+        sparks.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1, fade: .55 + Math.random() * .35, colour: i % 5 ? colour : '#ffc933' });
+      }
+      if (!running) { running = true; last = performance.now(); requestAnimationFrame(frame); }
+    }
+
+    function frame(now) {
+      const dt = Math.min((now - last) / 1000, .04);
+      last = now;
+      ctx.clearRect(0, 0, innerWidth, innerHeight);
+      ctx.lineCap = 'round';
+      ctx.lineWidth = 2.5;
+      sparks = sparks.filter(s => (s.life -= s.fade * dt) > 0);
+      for (const s of sparks) {
+        const drag = Math.exp(-1.5 * dt);
+        s.vx *= drag;
+        s.vy = s.vy * drag + 110 * dt;
+        s.x += s.vx * dt;
+        s.y += s.vy * dt;
+        ctx.globalAlpha = Math.min(1, s.life * 1.6);
+        ctx.strokeStyle = s.colour;
+        ctx.beginPath();
+        ctx.moveTo(s.x, s.y);
+        ctx.lineTo(s.x - s.vx * .06, s.y - s.vy * .06);
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+      if (sparks.length) requestAnimationFrame(frame);
+      else { running = false; ctx.clearRect(0, 0, innerWidth, innerHeight); }
+    }
+
+    function show(count) {
+      for (let i = 0; i < count; i++) {
+        setTimeout(() => burst(innerWidth * (.12 + Math.random() * .76), innerHeight * (.12 + Math.random() * .35)), i * 320);
+      }
+    }
+    if (!calm.matches) setTimeout(() => show(5), 900);
+    // A direct press is a request for motion, so it works even with reduced motion, just smaller.
+    document.getElementById('light').addEventListener('click', () => show(calm.matches ? 1 : 9));
+
+    /* Countdown to midnight in Nepal (UTC+5:45). Afterwards the line is a plain dedication. */
+    const midnight = Date.UTC(2026, 11, 31, 18, 15);
+    const line = document.getElementById('countdown');
+    const dedication = line.textContent;
+    function tick() {
+      const left = Math.ceil((midnight - Date.now()) / 1000);
+      if (left <= 0) return false;
+      const d = Math.floor(left / 86400), h = Math.floor(left / 3600) % 24, m = Math.floor(left / 60) % 60, s = left % 60;
+      line.textContent = `${d ? d + 'd ' : ''}${h}h ${m}m ${s}s until midnight in Nepal`;
+      return true;
+    }
+    if (tick()) {
+      const timer = setInterval(() => {
+        if (tick()) return;
+        clearInterval(timer);
+        line.textContent = dedication;
+        if (!calm.matches) show(12);
+      }, 1000);
+    }
+
+    /* Photo viewer. Without JavaScript the links simply open the image. */
+    const viewer = document.getElementById('viewer');
+    const photos = [...document.querySelectorAll('.photo')];
+    const big = viewer.querySelector('img');
+    let at = 0;
+    function open(i) {
+      at = (i + photos.length) % photos.length;
+      big.src = photos[at].href;
+      big.alt = photos[at].querySelector('img').alt;
+      viewer.querySelector('.count').textContent = `${at + 1} of ${photos.length}`;
+      if (!viewer.open) viewer.showModal();
+    }
+    photos.forEach((p, i) => p.addEventListener('click', e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      open(i);
+    }));
+    viewer.querySelector('.close').onclick = () => viewer.close();
+    viewer.querySelector('.prev').onclick = () => open(at - 1);
+    viewer.querySelector('.next').onclick = () => open(at + 1);
+    viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close(); });
+    viewer.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') open(at - 1);
+      if (e.key === 'ArrowRight') open(at + 1);
+    });
+  </script>
+</body>
+
+</html>
